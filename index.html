@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Saint-Valentin 💖</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        color: white;
+        margin: 0;
+        padding: 50px;
+    }
+
+    h1 {
+        font-size: 2.5em;
+    }
+
+    .buttons {
+        margin-top: 30px;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        margin: 10px;
+        transition: 0.3s;
+    }
+
+    #yesBtn {
+        background-color: #ff4d6d;
+        color: white;
+    }
+
+    #noBtn {
+        background-color: white;
+        color: #ff4d6d;
+        position: relative;
+    }
+
+    #gift {
+        font-size: 80px;
+        margin-top: 40px;
+        display: none;
+        cursor: pointer;
+    }
+
+    #clickText {
+        display: none;
+        font-size: 24px;
+        margin-top: 10px;
+        color: black;
+    }
+
+    #photo {
+        display: none;
+        margin-top: 20px;
+    }
+
+    img {
+        max-width: 300px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+</style>
+</head>
+<body>
+
+<h1>Est-ce que tu veux être mon Valentin Cromi ? 💘</h1>
+
+<div class="buttons">
+    <button id="yesBtn">Oui ❤️</button>
+    <button id="noBtn">Non 😢</button>
+</div>
+
+<div id="gift">🎁</div>
+<p id="clickText">Clique sur le cadeau 🎁</p>
+
+<div id="photo">
+    <h2>OUIIII HIHI 💖 et on regarde GOT 🍿🐺</h2>
+    <img src="https://img.freepik.com/photos-gratuite/monstre-pate-modeler-bleu-vue-face_23-2149554793.jpg?t=st=1770824932~exp=1770828532~hmac=58756a54120fdf28085ff0248925b9577c96b170a863b3ab3c975e54c9dc7a0d" alt="Monstre trop mignon">
+</div>
+
+<script>
+    const yesBtn = document.getElementById("yesBtn");
+    const noBtn = document.getElementById("noBtn");
+    const gift = document.getElementById("gift");
+    const clickText = document.getElementById("clickText");
+    const photo = document.getElementById("photo");
+
+    // Affiche le cadeau et le texte d'instruction
+    yesBtn.addEventListener("click", () => {
+        gift.style.display = "block";
+        clickText.style.display = "block";
+    });
+
+    // Clique sur le cadeau → le transforme et montre la photo
+    gift.addEventListener("click", () => {
+        gift.textContent = "💝";
+        photo.style.display = "block";
+        clickText.style.display = "none"; // cache le texte après le clic
+    });
+
+    // Le bouton "Non" fuit quand on approche
+    noBtn.addEventListener("mouseover", () => {
+        const x = Math.random() * 300 - 150;
+        const y = Math.random() * 200 - 100;
+        noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
